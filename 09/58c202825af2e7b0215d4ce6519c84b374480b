@@ -1,0 +1,56 @@
+src/components/providers/forms/ProviderForm.tsx
+  s_629e41cb1aaab3::t_c9d7fb1d790b59 257-262
+src-tauri/src/codex_config/tests.rs
+  s_629e41cb1aaab3::t_b0c665c516f6ff 7
+  s_629e41cb1aaab3::t_732d0150237ec3 665-666,1277-1278,1291-1292,1305-1306,1319-1320,1333-1334,1347-1348,1701-1702
+src-tauri/src/codex_config.rs
+  s_629e41cb1aaab3::t_ae5dc11ff9ef98 1514-1516,1585-1595,1644-1645,3034,3048,3076,3138,3142-3152,3756-3768,3808-3816
+src/components/providers/forms/hooks/useCodexConfigState.ts
+  s_629e41cb1aaab3::t_c9d7fb1d790b59 43-53,104-107
+src-tauri/src/codex_config/tests/tool_overrides.rs
+  s_629e41cb1aaab3::t_b0c665c516f6ff 1-5,11-17,19-20,27,34,47-55,68-69,78-81
+  s_629e41cb1aaab3::t_fa0d85c3066e43 6-10,18,21-26,28-33,35-46,56-67,70-77
+tests/components/CodexFormFields.catalogReorder.test.tsx
+  s_629e41cb1aaab3::t_d3f8d31c524962 79-108,127-128
+  s_629e41cb1aaab3::t_6ea286eff4caba 109-126,129-141
+src/types.ts
+  s_629e41cb1aaab3::t_c9d7fb1d790b59 298-300
+src/components/providers/forms/CodexFormFields.tsx
+  s_629e41cb1aaab3::t_c9d7fb1d790b59 276-279,403-405,1746-1787
+  s_629e41cb1aaab3::t_8ead72b33b9cb7 1788-1815
+tests/components/ProviderForm.codexCatalog.test.ts
+  s_629e41cb1aaab3::t_b0c665c516f6ff 9-23,35-36
+  s_629e41cb1aaab3::t_bd5b8b586993e2 24-34,37-47
+src/i18n/locales/de.json
+  s_629e41cb1aaab3::t_6e415c608573f9 2381-2385
+src/i18n/locales/en.json
+  s_629e41cb1aaab3::t_245b680e5774cd 2381-2385
+src/i18n/locales/ja.json
+  s_629e41cb1aaab3::t_f542b2bf3e3f82 2381-2385
+src/i18n/locales/ko.json
+  s_629e41cb1aaab3::t_8fa591f226b13b 2381-2385
+src/i18n/locales/ru.json
+  s_629e41cb1aaab3::t_8894fa767a7e3e 2381-2385
+src/i18n/locales/tr.json
+  s_629e41cb1aaab3::t_e7de46491a8cd8 2310-2314
+src/i18n/locales/zh-TW.json
+  s_629e41cb1aaab3::t_d0ac9ef5d2c9ab 2378-2382
+src/i18n/locales/zh.json
+  s_629e41cb1aaab3::t_c59cd7afda56d7 2381-2385
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0958c202825af2e7b0215d4ce6519c84b374480b",
+  "prompts": {},
+  "sessions": {
+    "s_629e41cb1aaab3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2537b-e769-7373-adb5-476eb9177c99",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhaotao1 <zhaotao1@lenovo.com>"
+    }
+  }
+}
