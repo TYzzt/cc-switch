@@ -1,0 +1,19 @@
+src-tauri/src/codex_config.rs
+  s_8b7489d28a6d77::t_66cd41b8b8b54d 2966-2988,3105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "92c2f05da5a6c2f0a12bbf01179a56b7233bb050",
+  "prompts": {},
+  "sessions": {
+    "s_8b7489d28a6d77": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26418-fffe-7ca1-98e0-7d0cf5d04c3b",
+        "model": "grok-4.7"
+      },
+      "human_author": "zhaotao1 <zhaotao1@lenovo.com>"
+    }
+  }
+}
